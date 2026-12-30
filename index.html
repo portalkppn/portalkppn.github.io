@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#edf6ff">
-  <meta name="description" content="NADIA, Navigasi Digital Aplikasi KPPN Tanjung Balai.">
+  <meta name="theme-color" content="#fafaf8">
+  <meta name="description" content="NADIA, Ruang Digital Terintegrasi KPPN Tanjung Balai.">
   <title>NADIA · KPPN Tanjung Balai</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23122b49'/%3E%3Cpath d='M13 13h9v9h-9zm13 0h9v9h-9zM13 26h9v9h-9zm13 0h9v9h-9z' fill='%23fff'/%3E%3C/svg%3E">
   <style>
@@ -31,19 +31,19 @@
       min-height: 100vh; min-height: 100svh;
       display: flex; flex-direction: column;
       isolation: isolate; position: relative;
-      background: #eaf3fc; overflow-wrap: anywhere;
+      background: #fafaf8; overflow-wrap: anywhere;
     }
     .sky {
       position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden;
+      /* Pearl Champagne */
       background:
-        radial-gradient(ellipse 49% 48% at 50% 45%, #fff 0%, #f8fcffcc 52%, transparent 100%),
-        radial-gradient(ellipse 41% 60% at 2% 9%, #ffffff 1%, transparent 95%),
-        radial-gradient(ellipse 58% 62% at 97% 5%, #c2ddfa 0%, transparent 98%),
-        radial-gradient(ellipse 49% 46% at 93% 90%, #dfddfd 0%, transparent 99%),
-        radial-gradient(ellipse 58% 57% at 10% 74%, #c5eafa 0%, transparent 96%),
-        linear-gradient(148deg,#e0edfb,#eef7ff 60%,#e8eefb);
+        radial-gradient(ellipse 46% 49% at 50% 43%, #fff 0%, #fffffff2 22%, #fafaf850 77%, transparent),
+        radial-gradient(ellipse 42% 51% at 97% 1%, #e8dcc594, #f7f5ef80 63%, transparent),
+        radial-gradient(ellipse 53% 63% at 2% 78%, #d3e5f6, transparent),
+        radial-gradient(ellipse 43% 56% at 100% 77%, #dfebf7, transparent),
+        linear-gradient(128deg, #fff, #f7f5ef 42%, #fafaf8 62%, #e3e8ee);
     }
-    .sky svg { width: 100%; height: 100%; display: block; opacity: .9; }
+    .sky svg { width: 100%; height: 100%; display: block; }
     h1, p { margin: 0; }
     header {
       display: flex; align-items: center; gap: 13px; padding: max(env(safe-area-inset-top),clamp(24px,4.2vh,50px)) var(--gutter) 0;
@@ -62,11 +62,22 @@
     }
     h1 {
       font-size: clamp(3rem,4.18vw,3.75rem); font-weight: 630; line-height: 1.12;
-      letter-spacing: .16em; padding-left: .16em; color: var(--navy);
+      letter-spacing: .16em; padding-left: .16em; color: #76603C;
+    }
+    @supports ((background-clip: text) or (-webkit-background-clip: text)) {
+      h1 {
+        background-image: linear-gradient(165deg, #76603C 0%, #A58B60 24%, #C6B18B 42%, #D4C19E 48%, #A58B60 57%, #76603C 100%);
+        -webkit-background-clip: text; background-clip: text;
+        -webkit-text-fill-color: transparent;
+        -webkit-text-stroke: .35px #76603C;
+      }
+    }
+    @media (forced-colors: active) {
+      h1 { background: none; color: CanvasText; -webkit-text-fill-color: CanvasText; -webkit-text-stroke: 0; }
     }
     .subtitle {
       margin-top: 9px; font-weight: 450; font-size: clamp(.9375rem,1.18vw,1.0625rem);
-      line-height: 1.5; letter-spacing: .022em; color: var(--secondary);
+      line-height: 1.5; letter-spacing: .022em; color: #52657A;
     }
     .launcher {
       width: 100%; max-width: 1160px;
@@ -314,44 +325,40 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   <div class="sky" aria-hidden="true">
     <svg viewBox="0 0 1600 960" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
       <defs>
-        <linearGradient id="air" x1="0" y1="1" x2=".16" y2="0">
-          <stop stop-color="#fff" stop-opacity=".76"/><stop offset=".4" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#7eade3" stop-opacity="0"/>
+        <linearGradient id="platinum" x1=".4" y1=".28" x2=".46" y2="1">
+          <stop stop-color="#fff" stop-opacity=".78"/>
+          <stop offset=".45" stop-color="#dfebf7" stop-opacity=".55"/>
+          <stop offset=".77" stop-color="#b4c9df" stop-opacity=".58"/>
+          <stop offset="1" stop-color="#fafaf8" stop-opacity=".7"/>
         </linearGradient>
-        <linearGradient id="ice" x1="0" x2=".24" y1="0" y2="1">
-          <stop stop-color="#fff" stop-opacity=".87"/><stop offset=".24" stop-color="#f3fcff" stop-opacity=".38"/>
-          <stop offset=".62" stop-color="#abd3f9" stop-opacity=".26"/><stop offset="1" stop-color="#719de7" stop-opacity=".34"/>
+        <linearGradient id="silk" x1="0" y1="0" x2="1" y2="0">
+          <stop stop-color="#f5faff" stop-opacity=".30"/>
+          <stop offset=".24" stop-color="#fff" stop-opacity=".82"/>
+          <stop offset=".54" stop-color="#fff" stop-opacity=".25"/>
+          <stop offset=".86" stop-color="#e8dcc5" stop-opacity=".57"/>
+          <stop offset="1" stop-color="#fff" stop-opacity=".75"/>
         </linearGradient>
-        <linearGradient id="spectrum" x2="1" y2=".18">
-          <stop stop-color="#7cc3f2" stop-opacity=".48"/><stop offset=".25" stop-color="#8bb9f2" stop-opacity=".28"/>
-          <stop offset=".55" stop-color="#feffff" stop-opacity=".22"/><stop offset=".89" stop-color="#9e9bec" stop-opacity=".29"/>
-          <stop offset="1" stop-color="#fff" stop-opacity=".43"/>
+        <linearGradient id="champagne" x2="1" y2="0">
+          <stop stop-color="#fff" stop-opacity=".3"/>
+          <stop offset=".3" stop-color="#fff" stop-opacity=".9"/>
+          <stop offset=".57" stop-color="#c4a678" stop-opacity=".68"/>
+          <stop offset=".73" stop-color="#fff"/>
+          <stop offset=".91" stop-color="#c1a06a" stop-opacity=".87"/>
+          <stop offset="1" stop-color="#fff"/>
         </linearGradient>
-        <linearGradient id="light" x2=".85" y2=".35">
-          <stop stop-color="#fff" stop-opacity=".95"/><stop offset=".47" stop-color="#fff" stop-opacity=".16"/>
-          <stop offset="1" stop-color="#fff" stop-opacity=".96"/>
+        <linearGradient id="pearl" x1=".52" y1="0" x2=".46" y2="1">
+          <stop stop-color="#fff" stop-opacity=".89"/>
+          <stop offset=".29" stop-color="#fff" stop-opacity=".29"/>
+          <stop offset=".55" stop-color="#dfebf7" stop-opacity=".41"/>
+          <stop offset="1" stop-color="#fafaf8" stop-opacity=".96"/>
         </linearGradient>
-        <linearGradient id="glint" x1=".5" x2=".51" y2="1">
-          <stop stop-color="#fff" stop-opacity=".78"/><stop offset=".37" stop-color="#fff" stop-opacity=".1"/>
-          <stop offset=".79" stop-color="#a5c6ff" stop-opacity=".17"/><stop offset="1" stop-color="#fff" stop-opacity=".8"/>
-        </linearGradient>
-        <radialGradient id="pearl" cx=".55" cy=".85" r=".74">
-          <stop stop-color="#fafeff" stop-opacity=".95"/><stop offset=".8" stop-color="#f5faff" stop-opacity=".5"/>
-          <stop offset="1" stop-color="#fff" stop-opacity=".76"/>
-        </radialGradient>
       </defs>
-      <!-- Refleksi lembut di tepi atas -->
-      <path d="M-40 360C290 196 616 261 944 -20H-40Z" fill="url(#air)" opacity=".59"/>
-      <path d="M1030 -12C860 176 262 130 -20 404V-12Z" fill="url(#light)" opacity=".39"/>
-      <path d="M-40 416C326 90 784 270 1062 -25" fill="none" stroke="url(#light)" opacity=".66"/>
-      <!-- Dua lipatan kaca di bawah area aplikasi -->
-      <path d="M-25 424C348 922 1104 1084 1640 304V1000H-25Z" fill="url(#ice)" stroke="url(#light)" stroke-width="2"/>
-      <path d="M-24 477C264 885 1257 1070 1650 188C1229 1144 315 832 -24 734Z" fill="url(#spectrum)"/>
-      <path d="M-50 532C467 932 1265 966 1650 196C1380 954 369 992 -50 626Z" fill="url(#glint)" stroke="url(#light)" stroke-width="1.4"/>
-      <path d="M-20 584C505 1007 1407 905 1684 110" fill="none" stroke="#fff" stroke-width="2" opacity=".56"/>
-      <path d="M-60 844C339 557 1201 1042 1670 344L1670 1020H-60Z" fill="url(#spectrum)" stroke="url(#light)" stroke-width="1.8"/>
-      <path d="M-40 887C475 470 1110 1166 1680 285C1206 1133 302 551 -40 968Z" fill="url(#glint)"/>
-      <path d="M-60 698C480 940 1193 630 1660 990V1000H-60Z" fill="url(#pearl)" stroke="url(#light)" stroke-width="2"/>
-      <path d="M-45 922C410 613 1160 1075 1640 479V1010H-45Z" fill="url(#air)" stroke="url(#light)" stroke-width="2"/>
+      <!-- Kaca platinum dengan pantulan champagne -->
+      <path d="M-24 448 C326 872 1155 1044 1624 321 V992 H-24Z" fill="url(#platinum)" stroke="#fff" stroke-width="1.8"/>
+      <path d="M-24 448 C326 872 1155 1044 1624 321 C1267 1058 284 870 -24 578Z" fill="url(#silk)"/>
+      <path d="M-24 578 C284 870 1267 1058 1624 321" fill="none" stroke="url(#champagne)" stroke-width="1.1" vector-effect="non-scaling-stroke"/>
+      <!-- Kaca mutiara di depan -->
+      <path d="M-24 877 C392 558 1080 1078 1624 597 V994 H-24Z" fill="url(#pearl)" stroke="#fff" stroke-opacity=".9" stroke-width="1.9"/>
     </svg>
 
   </div>
@@ -365,7 +372,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   </header>
   <main>
     <h1>NADIA</h1>
-    <p class="subtitle">Navigasi Digital Aplikasi</p>
+    <p class="subtitle">Ruang Digital Terintegrasi</p>
     <nav class="launcher" aria-label="Aplikasi KPPN Tanjung Balai">
       <a class="app" data-app="revolving" href="https://portalkppn.github.io/uangpersediaansatker/" aria-label="Dashboard Monitoring Revolving UP">
           <span class="crystal" aria-hidden="true">
